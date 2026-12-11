@@ -1,0 +1,14 @@
+Enemy Room
+choice - dest(currentRoom)
+pick random 1-2
+if 1
+continue to current
+if 2 
+enemy room dest1=currentRoom
+R1A --> R1A
+    \
+	  R2B
+	/  /
+  Enemy --> dest2,dest3 --> Death Room
+
+  If
