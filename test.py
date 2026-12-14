@@ -29,7 +29,7 @@ you to the next room and the others will lead you to monsters. which path do you
 R3A = Rooms.Room("""Your on the third floor. Three monsters are blocking your way. 
 What would you do?""","fight it","find another path",None,R2A,None,None) # Floor 3, Room A
 R3AFAPath = Rooms.Room("""You find another path and there is more monsters to fight!
-What would you do if there were monsters right in front of you? (If you get the reference.) (Near the end of the ninth floor if you choose a path, it will send you back to this floor so be careful.)""","fight them","run like a coward",None,R2A,None,None) # Floor 3, Room A Another Path
+What would you do if there were monsters right in front of you? (If you get the reference.) (Near the end of the ninth floor if you choose a path, it will send you back to this floor so be careful.) (Also if you fight them, you might have to fight them again.)""","fight them","run like a coward",None,R2A,None,None) # Floor 3, Room A Another Path
 R3B = Rooms.Room("""Your on the third floor. You've found a treasure chest in a dead end of the 
 third floor. Will you open it? (open/leave)""","open","leave",None,R2A,None,None) # Floor 3, Room B
 R3C = Rooms.Room("""Your on the third floor. You see two paths. One that has snakes that will be easily passed,
